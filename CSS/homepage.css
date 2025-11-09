@@ -1,0 +1,14 @@
+.home_page {
+    background-image: linear-gradient(rgba(140, 140, 140, 0.273)), url(./../Images/beautiful-mountain-landscape.jpg);
+    background-position: 0 0;
+    background-size: cover;
+}
+
+.home_page h1 {
+    font-family:  "Montserrat", sans-serif;
+    font-size: 30px;
+    font-weight: 600;
+    letter-spacing: 4px;
+    background-color: rgba(140, 140, 140, 0.3);
+
+}
